@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: AggroYell
+## Notes: Warns you loudly when your threat climbs into pull range.
+## Author: Written for 3.3.5a
+## Version: 1.0
+## SavedVariables: AggroYellDB
+
+AggroYell.lua
